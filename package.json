@@ -30,7 +30,7 @@
     "@11ty/eleventy": "^3.1.8",
     "autoprefixer": "^10.7.1",
     "cross-env": "^10.1.0",
-    "cssnano": "^10.0.1",
+    "cssnano": "^10.0.2",
     "html-minifier-terser": "^7.2.0",
     "npm-run-all": "^4.1.5",
     "postcss": "^8.5.34",
