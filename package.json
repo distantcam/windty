@@ -27,7 +27,7 @@
     "url": "https://github.com/distantcam/windty/issues"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "autoprefixer": "^10.7.1",
     "cross-env": "^10.1.0",
     "cssnano": "^10.2.0",
